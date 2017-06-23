@@ -32,13 +32,12 @@ Returns the current command buffer.
 
 ## InitializePrinter() and SendBuffer() example C#/.NET 4.6
 
-`using e3kdrv`
+    using e3kdrv;
+    using System.Drawing;
 
-`using System.Drawing`
-
-`public void Main()`
-`{`
-`    Epic3000.InitializePrinter("USB001");`
-`    //Commands`
-`    Epic3000.SendBuffer();`
-`}`
+    public void Main()
+    {
+        Epic3000.InitializePrinter("USB001");
+        //Commands
+        Epic3000.SendBuffer();
+    }
