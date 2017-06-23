@@ -4,18 +4,18 @@ Below are the functions currently supported by the latest version.
 
 ----------
 
-> [[Getting started|init]]
+> [[Getting started|Getting Started]]
 
-> [[Text and Justification|text]]
->> [[Writing Text|writing-text]]
+> [[Text and Justification|Text and Justification]]
+>> [[Writing Text|Text]]
 
->> [[Setting Justification|justification]]
+>> [[Setting Justification|Justification]]
 
-> [[Barcodes|barcode]]
+> [[Barcodes|Barcodes]]
 
-> [[Drawing Images|drawing]]
+> [[Drawing Images|Images]]
 
-> [[Functions|functions]]
+> [[Functions|Misc. Functions]]
 
 ----------
 
